@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CEFR Verbs Flashcards (Mobile + TTS)</title>
+  <style>
+    :root {
+      --bg: #f4f6fb;
+      --card-bg: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --border: #e5e7eb;
+      --accent-bg: #eff6ff;
+      --accent-text: #1e40af;
+      --tts-bg: #ffffff;
+      --tts-border: #93c5fd;
+      --tts-text: #1d4ed8;
+      --error-bg: #fef2f2;
+      --error-border: #fecaca;
+      --error-text: #991b1b;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .app {
+      width: 100%;
+      max-width: 560px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .header {
+      text-align: center;
+    }
+
+    .header h1 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .counter {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    select {
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--card-bg);
+      color: var(--text);
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .progress-bar {
+      width: 100%;
+      height: 6px;
+      background: var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-top: 12px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: var(--primary);
+      width: 0%;
+      transition: width 0.25s ease;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 20px;
+      box-shadow: 0 8px 22px rgba(15, 23, 42, 0.06);
+      text-align: center;
+      min-height: 280px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .card.error {
+      background: var(--error-bg);
+      border-color: var(--error-border);
+      color: var(--error-text);
+    }
+
+    .meta-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .number-badge,
+    .cefr-badge,
+    .domain-badge {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+    }
+
+    .number-badge {
+      color: var(--muted);
+      background: #f3f4f6;
+      border-color: #e5e7eb;
+    }
+
+    .domain-everyday {
+      background: #f0fdf4;
+      color: #166534;
+      border-color: #bbf7d0;
+    }
+
+    .domain-academic {
+      background: #f0f9ff;
+      color: #075985;
+      border-color: #bae6fd;
+    }
+
+    .cefr-A1 { background: #ecfdf5; color: #065f46; border-color: #a7f3d0; }
+    .cefr-A2 { background: #eff6ff; color: #1e40af; border-color: #bfdbfe; }
+    .cefr-B1 { background: #f5f3ff; color: #5b21b6; border-color: #ddd6fe; }
+    .cefr-B2 { background: #fefce8; color: #854d0e; border-color: #fde047; }
+    .cefr-C1 { background: #fff7ed; color: #9a3412; border-color: #fed7aa; }
+    .cefr-C2 { background: #fef2f2; color: #991b1b; border-color: #fecaca; }
+    .cefr-OTHER { background: #f3f4f6; color: #374151; border-color: #d1d5db; }
+
+    .arabic-word {
+      font-size: 2rem;
+      font-weight: 700;
+      direction: rtl;
+      color: var(--text);
+      line-height: 1.4;
+    }
+
+    details {
+      background: var(--accent-bg);
+      border: 1px solid #bfdbfe;
+      border-radius: 14px;
+      padding: 14px 16px;
+      transition: all 0.2s ease;
+    }
+
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--accent-text);
+      list-style: none;
+      user-select: none;
+      font-size: 1rem;
+      min-height: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary::after {
+      content: "▾";
+    }
+
+    details[open] summary::after {
+      content: "▴";
+    }
+
+    .answer-body {
+      margin-top: 14px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .english-word {
+      font-size: 1.85rem;
+      font-weight: 700;
+      color: #111827;
+      letter-spacing: 0.3px;
+    }
+
+    .tts-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 40px;
+      padding: 8px 18px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--tts-text);
+      background: var(--tts-bg);
+      border: 1px solid var(--tts-border);
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.15s ease, transform 0.1s ease;
+    }
+
+    .tts-btn:hover {
+      background: #dbeafe;
+    }
+
+    .tts-btn:active {
+      transform: scale(0.96);
+    }
+
+    .tts-btn.speaking {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    .tts-note,
+    .level-note {
+      font-size: 0.72rem;
+      color: var(--muted);
+    }
+
+    .level-note {
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .controls {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .nav-btn {
+      min-height: 50px;
+      padding: 12px 16px;
+      font-size: 1rem;
+      font-weight: 600;
+      border-radius: 12px;
+      border: none;
+      cursor: pointer;
+      transition: background 0.2s ease, transform 0.1s ease;
+    }
+
+    .nav-btn:active:not(:disabled) {
+      transform: scale(0.98);
+    }
+
+    .btn-prev {
+      background: #e5e7eb;
+      color: #111827;
+    }
+
+    .btn-prev:hover:not(:disabled) {
+      background: #d1d5db;
+    }
+
+    .btn-next {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .btn-next:hover:not(:disabled) {
+      background: var(--primary-hover);
+    }
+
+    .nav-btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .hint {
+      text-align: center;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .footer {
+      text-align: center;
+      font-size: 0.78rem;
+      color: var(--muted);
+      padding-top: 6px;
+      border-top: 1px solid var(--border);
+    }
+
+    @media (min-width: 520px) {
+      body { padding: 24px; }
+      .header h1 { font-size: 1.55rem; }
+      .toolbar { flex-direction: row; justify-content: center; }
+      select { width: auto; min-height: 38px; font-size: 0.85rem; }
+      .card { padding: 36px 28px; min-height: 310px; }
+      .arabic-word { font-size: 2.3rem; }
+      .english-word { font-size: 2.05rem; }
+    }
+  </style>
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <h1>CEFR Verbs Flashcards</h1>
+      <div class="counter" id="counter">Loading verbs...</div>
+      <div class="toolbar">
+        <select id="sortOrder" aria-label="Sort by frequency">
+          <option value="combined">Frequency: Overall (Everyday + Academic)</option>
+          <option value="everyday-first">Frequency: Everyday Use First</option>
+          <option value="academic-first">Frequency: Academic English First</option>
+        </select>
+        <select id="levelFilter" aria-label="Filter by CEFR level">
+          <option value="ALL">All Levels (A1–C2)</option>
+        </select>
+      </div>
+      <div class="progress-bar">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+    </header>
+
+    <section class="card" id="cardEl" aria-live="polite">
+      <div class="meta-row">
+        <span class="number-badge" id="numberBadge">#1</span>
+        <span class="cefr-badge cefr-A1" id="cefrBadge">CEFR A1</span>
+        <span class="domain-badge domain-everyday" id="domainBadge">Everyday</span>
+      </div>
+      <div class="arabic-word" id="arabicWord">...</div>
+
+      <details id="answerDetails">
+        <summary id="summaryLabel">Show English Verb</summary>
+        <div class="answer-body">
+          <div class="english-word" id="englishWord">...</div>
+          <button type="button" class="tts-btn" id="ttsBtn" aria-label="Listen to English verb pronunciation">
+            🔊 Listen
+          </button>
+          <div class="tts-note" id="ttsNote" hidden>Speech synthesis is not supported in this browser.</div>
+          <div class="level-note" id="levelNote">CEFR A1 • Everyday Use</div>
+        </div>
+      </details>
+    </section>
+
+    <nav class="controls" aria-label="Flashcard navigation">
+      <button type="button" class="nav-btn btn-prev" id="prevBtn" disabled>← Previous</button>
+      <button type="button" class="nav-btn btn-next" id="nextBtn" disabled>Next →</button>
+    </nav>
+
+    <p class="hint">Edit <code>verbs.json</code> anytime to add verbs. Run via VS Code Live Server or GitHub Pages.</p>
+
+    <footer class="footer">
+      Copyright &copy; Created by: Eltayeb Ail Abdalla Mohmed - King Saud Uinversity
+    </footer>
+  </main>
+
+  <script>
+    const DATA_URL = "./verbs.json";
+    const KNOWN_LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"];
+
+    let verbs = [];
+    let activeDeck = [];
+    let currentIndex = 0;
+
+    const cardEl = document.getElementById("cardEl");
+    const counterEl = document.getElementById("counter");
+    const sortOrderEl = document.getElementById("sortOrder");
+    const levelFilterEl = document.getElementById("levelFilter");
+    const progressFillEl = document.getElementById("progressFill");
+    const numberBadgeEl = document.getElementById("numberBadge");
+    const cefrBadgeEl = document.getElementById("cefrBadge");
+    const domainBadgeEl = document.getElementById("domainBadge");
+    const arabicWordEl = document.getElementById("arabicWord");
+    const englishWordEl = document.getElementById("englishWord");
+    const ttsBtn = document.getElementById("ttsBtn");
+    const ttsNoteEl = document.getElementById("ttsNote");
+    const levelNoteEl = document.getElementById("levelNote");
+    const answerDetailsEl = document.getElementById("answerDetails");
+    const summaryLabelEl = document.getElementById("summaryLabel");
+    const prevBtn = document.getElementById("prevBtn");
+    const nextBtn = document.getElementById("nextBtn");
+
+    const speechSupported = "speechSynthesis" in window && "SpeechSynthesisUtterance" in window;
+    if (!speechSupported) {
+      ttsBtn.hidden = true;
+      ttsNoteEl.hidden = false;
+    }
+
+    function stopSpeech() {
+      if (speechSupported) {
+        window.speechSynthesis.cancel();
+        ttsBtn.classList.remove("speaking");
+        ttsBtn.textContent = "🔊 Listen";
+      }
+    }
+
+    function speakCurrentVerb() {
+      if (!speechSupported || !activeDeck[currentIndex]) return;
+      const word = activeDeck[currentIndex].verb;
+      window.speechSynthesis.cancel();
+
+      const utterance = new SpeechSynthesisUtterance(word);
+      utterance.lang = "en-US";
+      utterance.rate = 0.9;
+      utterance.onstart = () => {
+        ttsBtn.classList.add("speaking");
+        ttsBtn.textContent = "🔊 Speaking...";
+      };
+      utterance.onend = utterance.onerror = () => {
+        ttsBtn.classList.remove("speaking");
+        ttsBtn.textContent = "🔊 Listen";
+      };
+      window.speechSynthesis.speak(utterance);
+    }
+
+    function normalizeVerb(entry, fallbackRank) {
+      if (!entry || typeof entry !== "object") return null;
+      const verb = String(entry.verb || "").trim();
+      const translation = String(entry.translation || "").trim();
+      if (!verb && !translation) return null;
+
+      const rawLevel = String(entry.level || "A1").trim().toUpperCase();
+      const level = KNOWN_LEVELS.includes(rawLevel) ? rawLevel : (rawLevel || "OTHER");
+      const domain = String(entry.domain || "everyday").trim().toLowerCase() === "academic"
+        ? "academic"
+        : "everyday";
+      const rank = Number.isFinite(Number(entry.rank)) ? Number(entry.rank) : fallbackRank;
+
+      return { verb: verb || "(missing)", translation: translation || "(missing)", level, domain, rank };
+    }
+
+    function populateLevelFilter(items) {
+      const previous = levelFilterEl.value || "ALL";
+      const presentLevels = [...new Set(items.map((v) => v.level))];
+      const orderedLevels = [
+        ...KNOWN_LEVELS.filter((lvl) => presentLevels.includes(lvl)),
+        ...presentLevels.filter((lvl) => !KNOWN_LEVELS.includes(lvl))
+      ];
+
+      levelFilterEl.innerHTML = `<option value="ALL">All Levels</option>`;
+      for (const lvl of orderedLevels) {
+        const opt = document.createElement("option");
+        opt.value = lvl;
+        opt.textContent = lvl;
+        levelFilterEl.appendChild(opt);
+      }
+
+      levelFilterEl.value = orderedLevels.includes(previous) ? previous : "ALL";
+    }
+
+    function buildDeck() {
+      const selectedLevel = levelFilterEl.value;
+      const sortMode = sortOrderEl.value;
+
+      let filtered = selectedLevel === "ALL"
+        ? [...verbs]
+        : verbs.filter((v) => v.level === selectedLevel);
+
+      if (sortMode === "everyday-first") {
+        filtered.sort((a, b) => (a.domain !== b.domain ? (a.domain === "everyday" ? -1 : 1) : a.rank - b.rank));
+      } else if (sortMode === "academic-first") {
+        filtered.sort((a, b) => (a.domain !== b.domain ? (a.domain === "academic" ? -1 : 1) : a.rank - b.rank));
+      } else {
+        filtered.sort((a, b) => a.rank - b.rank);
+      }
+
+      activeDeck = filtered;
+      currentIndex = 0;
+      renderVerb();
+    }
+
+    function renderVerb() {
+      stopSpeech();
+      cardEl.classList.remove("error");
+
+      if (!activeDeck.length) {
+        counterEl.textContent = "0 verbs";
+        arabicWordEl.textContent = "لا توجد أفعال";
+        englishWordEl.textContent = "No verbs match this filter";
+        prevBtn.disabled = true;
+        nextBtn.disabled = true;
+        progressFillEl.style.width = "0%";
+        return;
+      }
+
+      const item = activeDeck[currentIndex];
+      const total = activeDeck.length;
+      const domainLabel = item.domain === "academic" ? "Academic" : "Everyday";
+      const badgeClass = KNOWN_LEVELS.includes(item.level) ? `cefr-${item.level}` : "cefr-OTHER";
+
+      counterEl.textContent = `Verb ${currentIndex + 1} of ${total}`;
+      numberBadgeEl.textContent = `#${currentIndex + 1}`;
+      cefrBadgeEl.textContent = `CEFR ${item.level}`;
+      cefrBadgeEl.className = `cefr-badge ${badgeClass}`;
+      domainBadgeEl.textContent = domainLabel;
+      domainBadgeEl.className = `domain-badge domain-${item.domain}`;
+      arabicWordEl.textContent = item.translation;
+      englishWordEl.textContent = item.verb;
+      levelNoteEl.textContent = `CEFR ${item.level} • ${domainLabel} Use`;
+
+      answerDetailsEl.open = false;
+      summaryLabelEl.textContent = "Show English Verb";
+      progressFillEl.style.width = `${((currentIndex + 1) / total) * 100}%`;
+      prevBtn.disabled = currentIndex === 0;
+      nextBtn.disabled = currentIndex === total - 1;
+    }
+
+    function showLoadError(message) {
+      cardEl.classList.add("error");
+      counterEl.textContent = "Data load error";
+      arabicWordEl.textContent = "تعذّر تحميل الملف";
+      englishWordEl.textContent = message;
+      prevBtn.disabled = true;
+      nextBtn.disabled = true;
+    }
+
+    async function init() {
+      try {
+        const res = await fetch(`${DATA_URL}?t=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const raw = await res.json();
+        const list = Array.isArray(raw) ? raw : raw?.verbs;
+        if (!Array.isArray(list)) throw new Error("JSON must be an array of verbs");
+
+        verbs = list
+          .map((entry, idx) => normalizeVerb(entry, idx + 1))
+          .filter(Boolean);
+
+        if (!verbs.length) throw new Error("No valid verb entries found");
+
+        populateLevelFilter(verbs);
+        buildDeck();
+      } catch (err) {
+        showLoadError(`Could not load verbs.json (${err.message})`);
+      }
+    }
+
+    ttsBtn.addEventListener("click", speakCurrentVerb);
+    sortOrderEl.addEventListener("change", buildDeck);
+    levelFilterEl.addEventListener("change", buildDeck);
+
+    answerDetailsEl.addEventListener("toggle", () => {
+      summaryLabelEl.textContent = answerDetailsEl.open ? "Hide English Verb" : "Show English Verb";
+      if (!answerDetailsEl.open) stopSpeech();
+    });
+
+    prevBtn.addEventListener("click", () => {
+      if (currentIndex > 0) {
+        currentIndex--;
+        renderVerb();
+      }
+    });
+
+    nextBtn.addEventListener("click", () => {
+      if (currentIndex < activeDeck.length - 1) {
+        currentIndex++;
+        renderVerb();
+      }
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "ArrowLeft" && currentIndex > 0) {
+        currentIndex--;
+        renderVerb();
+      } else if (event.key === "ArrowRight" && currentIndex < activeDeck.length - 1) {
+        currentIndex++;
+        renderVerb();
+      }
+    });
+
+    init();
+  </script>
+</body>
+</html>
