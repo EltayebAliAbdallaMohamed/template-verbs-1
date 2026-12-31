@@ -1,222 +1,2804 @@
 [
-  { "verb": "be", "translation": "يكون", "level": "A1", "domain": "everyday", "rank": 1 },
-  { "verb": "have", "translation": "يملك / لديه", "level": "A1", "domain": "everyday", "rank": 2 },
-  { "verb": "do", "translation": "يفعل", "level": "A1", "domain": "everyday", "rank": 3 },
-  { "verb": "say", "translation": "يقول", "level": "A1", "domain": "everyday", "rank": 4 },
-  { "verb": "go", "translation": "يذهب", "level": "A1", "domain": "everyday", "rank": 5 },
-  { "verb": "get", "translation": "يحصل على", "level": "A1", "domain": "everyday", "rank": 6 },
-  { "verb": "make", "translation": "يصنع / يفعل", "level": "A1", "domain": "everyday", "rank": 7 },
-  { "verb": "know", "translation": "يعرف", "level": "A1", "domain": "everyday", "rank": 8 },
-  { "verb": "think", "translation": "يعتقد / يفكر", "level": "A1", "domain": "everyday", "rank": 9 },
-  { "verb": "take", "translation": "يأخذ", "level": "A1", "domain": "everyday", "rank": 10 },
-  { "verb": "see", "translation": "يرى", "level": "A1", "domain": "everyday", "rank": 11 },
-  { "verb": "come", "translation": "يأتي", "level": "A1", "domain": "everyday", "rank": 12 },
-  { "verb": "want", "translation": "يريد", "level": "A1", "domain": "everyday", "rank": 13 },
-  { "verb": "look", "translation": "ينظر", "level": "A1", "domain": "everyday", "rank": 14 },
-  { "verb": "use", "translation": "يستخدم", "level": "A1", "domain": "everyday", "rank": 15 },
-  { "verb": "find", "translation": "يجد", "level": "A1", "domain": "everyday", "rank": 16 },
-  { "verb": "give", "translation": "يعطي", "level": "A1", "domain": "everyday", "rank": 17 },
-  { "verb": "tell", "translation": "يخبر", "level": "A1", "domain": "everyday", "rank": 18 },
-  { "verb": "work", "translation": "يعمل", "level": "A1", "domain": "everyday", "rank": 19 },
-  { "verb": "call", "translation": "يتصل / ينادي", "level": "A1", "domain": "everyday", "rank": 20 },
-  { "verb": "try", "translation": "يحاول", "level": "A1", "domain": "everyday", "rank": 21 },
-  { "verb": "ask", "translation": "يسأل", "level": "A1", "domain": "everyday", "rank": 22 },
-  { "verb": "need", "translation": "يحتاج", "level": "A1", "domain": "everyday", "rank": 23 },
-  { "verb": "feel", "translation": "يشعر", "level": "A1", "domain": "everyday", "rank": 24 },
-  { "verb": "become", "translation": "يصبح", "level": "A1", "domain": "everyday", "rank": 25 },
-  { "verb": "leave", "translation": "يغادر / يترك", "level": "A1", "domain": "everyday", "rank": 26 },
-  { "verb": "put", "translation": "يضع", "level": "A1", "domain": "everyday", "rank": 27 },
-  { "verb": "mean", "translation": "يعني", "level": "A1", "domain": "everyday", "rank": 28 },
-  { "verb": "keep", "translation": "يحفظ / يبقي", "level": "A1", "domain": "everyday", "rank": 29 },
-  { "verb": "let", "translation": "يدع / يسمح", "level": "A1", "domain": "everyday", "rank": 30 },
-  { "verb": "begin", "translation": "يبدأ", "level": "A1", "domain": "everyday", "rank": 31 },
-  { "verb": "help", "translation": "يساعد", "level": "A1", "domain": "everyday", "rank": 32 },
-  { "verb": "talk", "translation": "يتحدث", "level": "A1", "domain": "everyday", "rank": 33 },
-  { "verb": "turn", "translation": "يدير / يتحول", "level": "A1", "domain": "everyday", "rank": 34 },
-  { "verb": "start", "translation": "يبدأ", "level": "A1", "domain": "everyday", "rank": 35 },
-  { "verb": "show", "translation": "يعرض / يظهر", "level": "A1", "domain": "everyday", "rank": 36 },
-  { "verb": "hear", "translation": "يسمع", "level": "A1", "domain": "everyday", "rank": 37 },
-  { "verb": "play", "translation": "يلعب", "level": "A1", "domain": "everyday", "rank": 38 },
-  { "verb": "run", "translation": "يركض / يدير", "level": "A1", "domain": "everyday", "rank": 39 },
-  { "verb": "move", "translation": "يتحرك / ينتقل", "level": "A1", "domain": "everyday", "rank": 40 },
-  { "verb": "like", "translation": "يُعْجَبْ بِ", "level": "A1", "domain": "everyday", "rank": 41 },
-  { "verb": "live", "translation": "يعيش", "level": "A1", "domain": "everyday", "rank": 42 },
-  { "verb": "believe", "translation": "يعتقد / يؤمن", "level": "A1", "domain": "everyday", "rank": 43 },
-  { "verb": "hold", "translation": "يمسك", "level": "A1", "domain": "everyday", "rank": 44 },
-  { "verb": "bring", "translation": "يحضر", "level": "A1", "domain": "everyday", "rank": 45 },
-  { "verb": "happen", "translation": "يحدث", "level": "A1", "domain": "everyday", "rank": 46 },
-  { "verb": "write", "translation": "يكتب", "level": "A1", "domain": "everyday", "rank": 47 },
-  { "verb": "sit", "translation": "يجلس", "level": "A1", "domain": "everyday", "rank": 48 },
-  { "verb": "stand", "translation": "يقف", "level": "A1", "domain": "everyday", "rank": 49 },
-  { "verb": "lose", "translation": "يخسر / يفقد", "level": "A1", "domain": "everyday", "rank": 50 },
-  { "verb": "pay", "translation": "يدفع", "level": "A1", "domain": "everyday", "rank": 51 },
-  { "verb": "meet", "translation": "يلتقي / يقابل", "level": "A1", "domain": "everyday", "rank": 52 },
-  { "verb": "include", "translation": "يتضمن", "level": "A1", "domain": "academic", "rank": 53 },
-  { "verb": "continue", "translation": "يستمر", "level": "A1", "domain": "everyday", "rank": 54 },
-  { "verb": "set", "translation": "يضع / يضبط", "level": "A1", "domain": "everyday", "rank": 55 },
-  { "verb": "learn", "translation": "يتعلم", "level": "A1", "domain": "everyday", "rank": 56 },
-  { "verb": "change", "translation": "يغير", "level": "A1", "domain": "everyday", "rank": 57 },
-  { "verb": "lead", "translation": "يقود", "level": "A1", "domain": "everyday", "rank": 58 },
-  { "verb": "understand", "translation": "يفهم", "level": "A1", "domain": "everyday", "rank": 59 },
-  { "verb": "watch", "translation": "يشاهد", "level": "A1", "domain": "everyday", "rank": 60 },
-  { "verb": "follow", "translation": "يتبع", "level": "A1", "domain": "everyday", "rank": 61 },
-  { "verb": "stop", "translation": "يتوقف", "level": "A1", "domain": "everyday", "rank": 62 },
-  { "verb": "create", "translation": "ينشئ", "level": "A1", "domain": "academic", "rank": 63 },
-  { "verb": "speak", "translation": "يتحدث", "level": "A1", "domain": "everyday", "rank": 64 },
-  { "verb": "read", "translation": "يقرأ", "level": "A1", "domain": "everyday", "rank": 65 },
-  { "verb": "allow", "translation": "يسمح", "level": "A1", "domain": "everyday", "rank": 66 },
-  { "verb": "add", "translation": "يضيف", "level": "A1", "domain": "everyday", "rank": 67 },
-  { "verb": "spend", "translation": "ينفق / يقضي", "level": "A1", "domain": "everyday", "rank": 68 },
-  { "verb": "grow", "translation": "ينمو", "level": "A1", "domain": "everyday", "rank": 69 },
-  { "verb": "open", "translation": "يفتح", "level": "A1", "domain": "everyday", "rank": 70 },
-  { "verb": "walk", "translation": "يمشي", "level": "A1", "domain": "everyday", "rank": 71 },
-  { "verb": "win", "translation": "يفوز", "level": "A1", "domain": "everyday", "rank": 72 },
-  { "verb": "offer", "translation": "يعرض", "level": "A1", "domain": "everyday", "rank": 73 },
-  { "verb": "remember", "translation": "يتذكر", "level": "A1", "domain": "everyday", "rank": 74 },
-  { "verb": "love", "translation": "يحب", "level": "A1", "domain": "everyday", "rank": 75 },
-  { "verb": "consider", "translation": "يعتبر / يفكر في", "level": "A1", "domain": "academic", "rank": 76 },
-  { "verb": "appear", "translation": "يظهر", "level": "A1", "domain": "academic", "rank": 77 },
-  { "verb": "buy", "translation": "يشتري", "level": "A1", "domain": "everyday", "rank": 78 },
-  { "verb": "wait", "translation": "ينتظر", "level": "A1", "domain": "everyday", "rank": 79 },
-  { "verb": "serve", "translation": "يخدم", "level": "A1", "domain": "everyday", "rank": 80 },
-  { "verb": "die", "translation": "يموت", "level": "A1", "domain": "everyday", "rank": 81 },
-  { "verb": "send", "translation": "يرسل", "level": "A1", "domain": "everyday", "rank": 82 },
-  { "verb": "expect", "translation": "يتوقع", "level": "A1", "domain": "everyday", "rank": 83 },
-  { "verb": "build", "translation": "يبني", "level": "A1", "domain": "everyday", "rank": 84 },
-  { "verb": "stay", "translation": "يبقى", "level": "A1", "domain": "everyday", "rank": 85 },
-  { "verb": "fall", "translation": "يسقط", "level": "A1", "domain": "everyday", "rank": 86 },
-  { "verb": "cut", "translation": "يقطع", "level": "A1", "domain": "everyday", "rank": 87 },
-  { "verb": "reach", "translation": "يصل إلى", "level": "A1", "domain": "everyday", "rank": 88 },
-  { "verb": "kill", "translation": "يقتل", "level": "A1", "domain": "everyday", "rank": 89 },
-  { "verb": "remain", "translation": "يبقى", "level": "A1", "domain": "academic", "rank": 90 },
-  { "verb": "suggest", "translation": "يقترح", "level": "A1", "domain": "academic", "rank": 91 },
-  { "verb": "raise", "translation": "يرفع", "level": "A1", "domain": "everyday", "rank": 92 },
-  { "verb": "pass", "translation": "يمر / ينجح", "level": "A1", "domain": "everyday", "rank": 93 },
-  { "verb": "sell", "translation": "يبيع", "level": "A1", "domain": "everyday", "rank": 94 },
-  { "verb": "require", "translation": "يتطلب", "level": "A1", "domain": "academic", "rank": 95 },
-  { "verb": "report", "translation": "يبلغ / يكتب تقريرا", "level": "A1", "domain": "academic", "rank": 96 },
-  { "verb": "decide", "translation": "يقرر", "level": "A1", "domain": "everyday", "rank": 97 },
-  { "verb": "pull", "translation": "يسحب", "level": "A1", "domain": "everyday", "rank": 98 },
-  { "verb": "break", "translation": "يكسر", "level": "A1", "domain": "everyday", "rank": 99 },
-  { "verb": "explain", "translation": "يشرح", "level": "A1", "domain": "academic", "rank": 100 },
-  { "verb": "hope", "translation": "يأمل", "level": "A1", "domain": "everyday", "rank": 101 },
-  { "verb": "develop", "translation": "يطور", "level": "A1", "domain": "academic", "rank": 102 },
-  { "verb": "carry", "translation": "يحمل", "level": "A1", "domain": "everyday", "rank": 103 },
-  { "verb": "drive", "translation": "يقود", "level": "A1", "domain": "everyday", "rank": 104 },
-  { "verb": "drink", "translation": "يشرب", "level": "A1", "domain": "everyday", "rank": 105 },
-  { "verb": "eat", "translation": "يأكل", "level": "A1", "domain": "everyday", "rank": 106 },
-  { "verb": "enjoy", "translation": "يستمتع", "level": "A1", "domain": "everyday", "rank": 107 },
-  { "verb": "finish", "translation": "ينهي", "level": "A1", "domain": "everyday", "rank": 108 },
-  { "verb": "fly", "translation": "يطير", "level": "A1", "domain": "everyday", "rank": 109 },
-  { "verb": "forget", "translation": "ينسى", "level": "A1", "domain": "everyday", "rank": 110 },
-  { "verb": "listen", "translation": "يستمع", "level": "A1", "domain": "everyday", "rank": 111 },
-  { "verb": "close", "translation": "يغلق", "level": "A1", "domain": "everyday", "rank": 112 },
-  { "verb": "answer", "translation": "يجيب", "level": "A1", "domain": "everyday", "rank": 113 },
-  { "verb": "arrive", "translation": "يصل", "level": "A1", "domain": "everyday", "rank": 114 },
-  { "verb": "choose", "translation": "يختار", "level": "A1", "domain": "everyday", "rank": 115 },
-  { "verb": "clean", "translation": "ينظف", "level": "A1", "domain": "everyday", "rank": 116 },
-  { "verb": "cook", "translation": "يطبخ", "level": "A1", "domain": "everyday", "rank": 117 },
-  { "verb": "dance", "translation": "يرقص", "level": "A1", "domain": "everyday", "rank": 118 },
-  { "verb": "draw", "translation": "يرسم", "level": "A1", "domain": "everyday", "rank": 119 },
-  { "verb": "dress", "translation": "يرتدي", "level": "A1", "domain": "everyday", "rank": 120 },
-  { "verb": "end", "translation": "ينتهي", "level": "A1", "domain": "everyday", "rank": 121 },
-  { "verb": "film", "translation": "يصور", "level": "A1", "domain": "everyday", "rank": 122 },
-  { "verb": "fill", "translation": "يملأ", "level": "A1", "domain": "everyday", "rank": 123 },
-  { "verb": "guess", "translation": "يخمن", "level": "A1", "domain": "everyday", "rank": 124 },
-  { "verb": "hate", "translation": "يكره", "level": "A1", "domain": "everyday", "rank": 125 },
-  { "verb": "invite", "translation": "يدعو", "level": "A1", "domain": "everyday", "rank": 126 },
-  { "verb": "join", "translation": "ينضم", "level": "A1", "domain": "everyday", "rank": 127 },
-  { "verb": "jump", "translation": "يقفز", "level": "A1", "domain": "everyday", "rank": 128 },
-  { "verb": "laugh", "translation": "يضحك", "level": "A1", "domain": "everyday", "rank": 129 },
-  { "verb": "lie", "translation": "يستلقي / يكذب", "level": "A1", "domain": "everyday", "rank": 130 },
-  { "verb": "marry", "translation": "يتزوج", "level": "A1", "domain": "everyday", "rank": 131 },
-  { "verb": "miss", "translation": "يفتقد / يفوته", "level": "A1", "domain": "everyday", "rank": 132 },
-  { "verb": "paint", "translation": "يدهن / يرسم", "level": "A1", "domain": "everyday", "rank": 133 },
-  { "verb": "phone", "translation": "يهاتف", "level": "A1", "domain": "everyday", "rank": 134 },
-  { "verb": "pick", "translation": "يختار / يلتقط", "level": "A1", "domain": "everyday", "rank": 135 },
-  { "verb": "plan", "translation": "يخطط", "level": "A1", "domain": "everyday", "rank": 136 },
-  { "verb": "practice", "translation": "يتدرب", "level": "A1", "domain": "everyday", "rank": 137 },
-  { "verb": "prefer", "translation": "يفضل", "level": "A1", "domain": "everyday", "rank": 138 },
-  { "verb": "prepare", "translation": "يستعد / يجهز", "level": "A1", "domain": "everyday", "rank": 139 },
-  { "verb": "push", "translation": "يدفع", "level": "A1", "domain": "everyday", "rank": 140 },
-  { "verb": "rain", "translation": "تمطر", "level": "A1", "domain": "everyday", "rank": 141 },
-  { "verb": "relax", "translation": "يسترخي", "level": "A1", "domain": "everyday", "rank": 142 },
-  { "verb": "rent", "translation": "يستأجر", "level": "A1", "domain": "everyday", "rank": 143 },
-  { "verb": "repair", "translation": "يصلح", "level": "A1", "domain": "everyday", "rank": 144 },
-  { "verb": "repeat", "translation": "يكرر", "level": "A1", "domain": "everyday", "rank": 145 },
-  { "verb": "reply", "translation": "يرد", "level": "A1", "domain": "everyday", "rank": 146 },
-  { "verb": "rest", "translation": "يستريح", "level": "A1", "domain": "everyday", "rank": 147 },
-  { "verb": "return", "translation": "يعود / يرجع", "level": "A1", "domain": "everyday", "rank": 148 },
-  { "verb": "ride", "translation": "يركب", "level": "A1", "domain": "everyday", "rank": 149 },
-  { "verb": "save", "translation": "يحفظ / يوفر", "level": "A1", "domain": "everyday", "rank": 150 },
-  { "verb": "share", "translation": "يشارك", "level": "A1", "domain": "everyday", "rank": 151 },
-  { "verb": "shop", "translation": "يتسوق", "level": "A1", "domain": "everyday", "rank": 152 },
-  { "verb": "shout", "translation": "يصرخ", "level": "A1", "domain": "everyday", "rank": 153 },
-  { "verb": "sing", "translation": "يغني", "level": "A1", "domain": "everyday", "rank": 154 },
-  { "verb": "sleep", "translation": "ينام", "level": "A1", "domain": "everyday", "rank": 155 },
-  { "verb": "smile", "translation": "يبتسم", "level": "A1", "domain": "everyday", "rank": 156 },
-  { "verb": "snow", "translation": "تثلج", "level": "A1", "domain": "everyday", "rank": 157 },
-  { "verb": "spell", "translation": "يتهجأ", "level": "A1", "domain": "everyday", "rank": 158 },
-  { "verb": "study", "translation": "يدرس", "level": "A1", "domain": "academic", "rank": 159 },
-  { "verb": "swim", "translation": "يسبح", "level": "A1", "domain": "everyday", "rank": 160 },
-  { "verb": "taste", "translation": "يتذوق", "level": "A1", "domain": "everyday", "rank": 161 },
-  { "verb": "teach", "translation": "يدرس / يعلم", "level": "A1", "domain": "everyday", "rank": 162 },
-  { "verb": "telephone", "translation": "يهاتف", "level": "A1", "domain": "everyday", "rank": 163 },
-  { "verb": "test", "translation": "يختبر", "level": "A1", "domain": "academic", "rank": 164 },
-  { "verb": "thank", "translation": "يشكر", "level": "A1", "domain": "everyday", "rank": 165 },
-  { "verb": "travel", "translation": "يسافر", "level": "A1", "domain": "everyday", "rank": 166 },
-  { "verb": "visit", "translation": "يزور", "level": "A1", "domain": "everyday", "rank": 167 },
-  { "verb": "wake", "translation": "يستيقظ", "level": "A1", "domain": "everyday", "rank": 168 },
-  { "verb": "wash", "translation": "يغسل", "level": "A1", "domain": "everyday", "rank": 169 },
-  { "verb": "wear", "translation": "يرتدي", "level": "A1", "domain": "everyday", "rank": 170 },
-  { "verb": "wish", "translation": "يتمنى", "level": "A1", "domain": "everyday", "rank": 171 },
-  { "verb": "worry", "translation": "يقلق", "level": "A1", "domain": "everyday", "rank": 172 },
-  { "verb": "describe", "translation": "يصف", "level": "A2", "domain": "everyday", "rank": 173 },
-  { "verb": "improve", "translation": "يحسّن", "level": "A2", "domain": "everyday", "rank": 174 },
-  { "verb": "avoid", "translation": "يتجنّب", "level": "A2", "domain": "everyday", "rank": 175 },
-  { "verb": "confirm", "translation": "يؤكّد", "level": "A2", "domain": "academic", "rank": 176 },
-  { "verb": "reduce", "translation": "يقلّل", "level": "A2", "domain": "academic", "rank": 177 },
-  { "verb": "achieve", "translation": "يحقق / ينجز", "level": "A2", "domain": "academic", "rank": 178 },
-  { "verb": "compare", "translation": "يقارن", "level": "B1", "domain": "academic", "rank": 179 },
-  { "verb": "analyze", "translation": "يحلّل", "level": "B1", "domain": "academic", "rank": 180 },
-  { "verb": "demonstrate", "translation": "يوضّح / يبرهن", "level": "B1", "domain": "academic", "rank": 181 },
-  { "verb": "discover", "translation": "يكتشف", "level": "A2", "domain": "everyday", "rank": 182 },
-  { "verb": "advise", "translation": "ينصح", "level": "A2", "domain": "everyday", "rank": 183 },
-  { "verb": "refuse", "translation": "يرفض", "level": "A2", "domain": "everyday", "rank": 184 },
-  { "verb": "complain", "translation": "يشكو", "level": "A2", "domain": "everyday", "rank": 185 },
-  { "verb": "adjust", "translation": "يعدّل / يضبط", "level": "A2", "domain": "everyday", "rank": 186 },
-  { "verb": "predict", "translation": "يتنبّأ", "level": "A2", "domain": "academic", "rank": 187 },
-  { "verb": "evaluate", "translation": "يقيّم", "level": "B1", "domain": "academic", "rank": 188 },
-  { "verb": "conclude", "translation": "يستنتج", "level": "B1", "domain": "academic", "rank": 189 },
-  { "verb": "estimate", "translation": "يقدّر", "level": "B1", "domain": "academic", "rank": 190 },
-  { "verb": "expand", "translation": "يوسّع", "level": "B1", "domain": "academic", "rank": 191 },
-  { "verb": "resolve", "translation": "يحلّ / يسوّي", "level": "B1", "domain": "everyday", "rank": 192 },
-  { "verb": "appreciate", "translation": "يقدّر / يثمن", "level": "B1", "domain": "everyday", "rank": 193 },
-  { "verb": "persuade", "translation": "يقنع", "level": "B1", "domain": "everyday", "rank": 194 },
-  { "verb": "publish", "translation": "ينشر", "level": "B1", "domain": "academic", "rank": 195 },
-  { "verb": "survive", "translation": "ينجو", "level": "B1", "domain": "everyday", "rank": 196 },
-  { "verb": "implement", "translation": "ينفّذ / يطبّق", "level": "B2", "domain": "academic", "rank": 197 },
-  { "verb": "emphasize", "translation": "يؤكّد على", "level": "B2", "domain": "academic", "rank": 198 },
-  { "verb": "clarify", "translation": "يوضّح", "level": "B2", "domain": "academic", "rank": 199 },
-  { "verb": "justify", "translation": "يبرّر", "level": "B2", "domain": "academic", "rank": 200 },
-  { "verb": "monitor", "translation": "يراقب", "level": "B2", "domain": "academic", "rank": 201 },
-  { "verb": "infer", "translation": "يستنتج / يستدلّ", "level": "B2", "domain": "academic", "rank": 202 },
-  { "verb": "attribute", "translation": "يعزو / ينسب إلى", "level": "B2", "domain": "academic", "rank": 203 },
-  { "verb": "contradict", "translation": "يناقض", "level": "B2", "domain": "academic", "rank": 204 },
-  { "verb": "retain", "translation": "يحتفظ بـ", "level": "B2", "domain": "academic", "rank": 205 },
-  { "verb": "compensate", "translation": "يعوّض", "level": "B2", "domain": "everyday", "rank": 206 },
-  { "verb": "sustain", "translation": "يستدام / يواصل", "level": "C1", "domain": "academic", "rank": 207 },
-  { "verb": "correlate", "translation": "يربط إحصائيًا", "level": "C1", "domain": "academic", "rank": 208 },
-  { "verb": "synthesize", "translation": "يركّب / يدمج", "level": "C1", "domain": "academic", "rank": 209 },
-  { "verb": "consolidate", "translation": "يدمج / يوحّد", "level": "C1", "domain": "academic", "rank": 210 },
-  { "verb": "endorse", "translation": "يؤيّد / يعتمد", "level": "C1", "domain": "academic", "rank": 211 },
-  { "verb": "disseminate", "translation": "ينشر / يعمّم", "level": "C1", "domain": "academic", "rank": 212 },
-  { "verb": "warrant", "translation": "يبرّر / يسوّغ", "level": "C1", "domain": "academic", "rank": 213 },
-  { "verb": "exacerbate", "translation": "يفاقم", "level": "C1", "domain": "academic", "rank": 214 },
-  { "verb": "reconcile", "translation": "يوفّق بين", "level": "C2", "domain": "academic", "rank": 215 },
-  { "verb": "ascertain", "translation": "يتحقّق من / يتيقّن", "level": "C2", "domain": "academic", "rank": 216 },
-  { "verb": "supersede", "translation": "يحلّ محلّ", "level": "C2", "domain": "academic", "rank": 217 },
-  { "verb": "juxtapose", "translation": "يُجاور / يقابل", "level": "C2", "domain": "academic", "rank": 218 },
-  { "verb": "abridge", "translation": "يختصر", "level": "C2", "domain": "academic", "rank": 219 },
-  { "verb": "demystify", "translation": "يبسّط / يزيل الغموض", "level": "C2", "domain": "academic", "rank": 220 }
+  {
+    "verb": "be",
+    "translation": "يكون",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 1
+  },
+  {
+    "verb": "have",
+    "translation": "يملك / لديه",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 2
+  },
+  {
+    "verb": "do",
+    "translation": "يفعل",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 3
+  },
+  {
+    "verb": "say",
+    "translation": "يقول",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 4
+  },
+  {
+    "verb": "go",
+    "translation": "يذهب",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 5
+  },
+  {
+    "verb": "get",
+    "translation": "يحصل على",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 6
+  },
+  {
+    "verb": "make",
+    "translation": "يصنع / يفعل",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 7
+  },
+  {
+    "verb": "know",
+    "translation": "يعرف",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 8
+  },
+  {
+    "verb": "think",
+    "translation": "يعتقد / يفكر",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 9
+  },
+  {
+    "verb": "take",
+    "translation": "يأخذ",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 10
+  },
+  {
+    "verb": "see",
+    "translation": "يرى",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 11
+  },
+  {
+    "verb": "come",
+    "translation": "يأتي",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 12
+  },
+  {
+    "verb": "want",
+    "translation": "يريد",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 13
+  },
+  {
+    "verb": "look",
+    "translation": "ينظر",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 14
+  },
+  {
+    "verb": "use",
+    "translation": "يستخدم",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 15
+  },
+  {
+    "verb": "find",
+    "translation": "يجد",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 16
+  },
+  {
+    "verb": "give",
+    "translation": "يعطي",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 17
+  },
+  {
+    "verb": "tell",
+    "translation": "يخبر",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 18
+  },
+  {
+    "verb": "work",
+    "translation": "يعمل",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 19
+  },
+  {
+    "verb": "call",
+    "translation": "يتصل / ينادي",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 20
+  },
+  {
+    "verb": "try",
+    "translation": "يحاول",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 21
+  },
+  {
+    "verb": "ask",
+    "translation": "يسأل",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 22
+  },
+  {
+    "verb": "need",
+    "translation": "يحتاج",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 23
+  },
+  {
+    "verb": "feel",
+    "translation": "يشعر",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 24
+  },
+  {
+    "verb": "become",
+    "translation": "يصبح",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 25
+  },
+  {
+    "verb": "leave",
+    "translation": "يغادر / يترك",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 26
+  },
+  {
+    "verb": "put",
+    "translation": "يضع",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 27
+  },
+  {
+    "verb": "mean",
+    "translation": "يعني",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 28
+  },
+  {
+    "verb": "keep",
+    "translation": "يحفظ / يبقي",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 29
+  },
+  {
+    "verb": "let",
+    "translation": "يدع / يسمح",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 30
+  },
+  {
+    "verb": "begin",
+    "translation": "يبدأ",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 31
+  },
+  {
+    "verb": "help",
+    "translation": "يساعد",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 32
+  },
+  {
+    "verb": "talk",
+    "translation": "يتحدث",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 33
+  },
+  {
+    "verb": "turn",
+    "translation": "يدير / يتحول",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 34
+  },
+  {
+    "verb": "start",
+    "translation": "يبدأ",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 35
+  },
+  {
+    "verb": "show",
+    "translation": "يعرض / يظهر",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 36
+  },
+  {
+    "verb": "hear",
+    "translation": "يسمع",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 37
+  },
+  {
+    "verb": "play",
+    "translation": "يلعب",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 38
+  },
+  {
+    "verb": "run",
+    "translation": "يركض / يدير",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 39
+  },
+  {
+    "verb": "move",
+    "translation": "يتحرك / ينتقل",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 40
+  },
+  {
+    "verb": "like",
+    "translation": "يُعْجَبْ بِ",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 41
+  },
+  {
+    "verb": "live",
+    "translation": "يعيش",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 42
+  },
+  {
+    "verb": "believe",
+    "translation": "يعتقد / يؤمن",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 43
+  },
+  {
+    "verb": "hold",
+    "translation": "يمسك",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 44
+  },
+  {
+    "verb": "bring",
+    "translation": "يُحْضِر / يجلب",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 45
+  },
+  {
+    "verb": "happen",
+    "translation": "يحدث",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 46
+  },
+  {
+    "verb": "write",
+    "translation": "يكتب",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 47
+  },
+  {
+    "verb": "sit",
+    "translation": "يجلس",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 48
+  },
+  {
+    "verb": "stand",
+    "translation": "يقف",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 49
+  },
+  {
+    "verb": "lose",
+    "translation": "يخسر / يفقد",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 50
+  },
+  {
+    "verb": "pay",
+    "translation": "يدفع",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 51
+  },
+  {
+    "verb": "meet",
+    "translation": "يلتقي / يقابل",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 52
+  },
+  {
+    "verb": "include",
+    "translation": "يتضمن",
+    "level": "A1",
+    "domain": "academic",
+    "rank": 53
+  },
+  {
+    "verb": "continue",
+    "translation": "يستمر",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 54
+  },
+  {
+    "verb": "set",
+    "translation": "يضع / يضبط",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 55
+  },
+  {
+    "verb": "learn",
+    "translation": "يتعلم",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 56
+  },
+  {
+    "verb": "change",
+    "translation": "يغير",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 57
+  },
+  {
+    "verb": "lead",
+    "translation": "يقود",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 58
+  },
+  {
+    "verb": "understand",
+    "translation": "يفهم",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 59
+  },
+  {
+    "verb": "watch",
+    "translation": "يشاهد",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 60
+  },
+  {
+    "verb": "follow",
+    "translation": "يتبع",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 61
+  },
+  {
+    "verb": "stop",
+    "translation": "يتوقف",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 62
+  },
+  {
+    "verb": "create",
+    "translation": "ينشئ",
+    "level": "A1",
+    "domain": "academic",
+    "rank": 63
+  },
+  {
+    "verb": "speak",
+    "translation": "يتحدث",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 64
+  },
+  {
+    "verb": "read",
+    "translation": "يقرأ",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 65
+  },
+  {
+    "verb": "allow",
+    "translation": "يسمح",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 66
+  },
+  {
+    "verb": "add",
+    "translation": "يضيف",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 67
+  },
+  {
+    "verb": "spend",
+    "translation": "ينفق / يقضي",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 68
+  },
+  {
+    "verb": "grow",
+    "translation": "ينمو",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 69
+  },
+  {
+    "verb": "open",
+    "translation": "يفتح",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 70
+  },
+  {
+    "verb": "walk",
+    "translation": "يمشي",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 71
+  },
+  {
+    "verb": "win",
+    "translation": "يفوز",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 72
+  },
+  {
+    "verb": "offer",
+    "translation": "يعرض",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 73
+  },
+  {
+    "verb": "remember",
+    "translation": "يتذكر",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 74
+  },
+  {
+    "verb": "love",
+    "translation": "يحب",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 75
+  },
+  {
+    "verb": "consider",
+    "translation": "يعتبر / يفكر في",
+    "level": "A1",
+    "domain": "academic",
+    "rank": 76
+  },
+  {
+    "verb": "appear",
+    "translation": "يظهر",
+    "level": "A1",
+    "domain": "academic",
+    "rank": 77
+  },
+  {
+    "verb": "buy",
+    "translation": "يشتري",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 78
+  },
+  {
+    "verb": "wait",
+    "translation": "ينتظر",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 79
+  },
+  {
+    "verb": "serve",
+    "translation": "يخدم",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 80
+  },
+  {
+    "verb": "die",
+    "translation": "يموت",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 81
+  },
+  {
+    "verb": "send",
+    "translation": "يرسل",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 82
+  },
+  {
+    "verb": "expect",
+    "translation": "يتوقع",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 83
+  },
+  {
+    "verb": "build",
+    "translation": "يبني",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 84
+  },
+  {
+    "verb": "stay",
+    "translation": "يبقى",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 85
+  },
+  {
+    "verb": "fall",
+    "translation": "يسقط",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 86
+  },
+  {
+    "verb": "cut",
+    "translation": "يقطع",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 87
+  },
+  {
+    "verb": "reach",
+    "translation": "يصل إلى",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 88
+  },
+  {
+    "verb": "kill",
+    "translation": "يقتل",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 89
+  },
+  {
+    "verb": "remain",
+    "translation": "يبقى",
+    "level": "A1",
+    "domain": "academic",
+    "rank": 90
+  },
+  {
+    "verb": "suggest",
+    "translation": "يقترح",
+    "level": "A1",
+    "domain": "academic",
+    "rank": 91
+  },
+  {
+    "verb": "raise",
+    "translation": "يرفع",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 92
+  },
+  {
+    "verb": "pass",
+    "translation": "يمر / ينجح",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 93
+  },
+  {
+    "verb": "sell",
+    "translation": "يبيع",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 94
+  },
+  {
+    "verb": "require",
+    "translation": "يتطلب",
+    "level": "A1",
+    "domain": "academic",
+    "rank": 95
+  },
+  {
+    "verb": "report",
+    "translation": "يبلغ / يكتب تقريرا",
+    "level": "A1",
+    "domain": "academic",
+    "rank": 96
+  },
+  {
+    "verb": "decide",
+    "translation": "يقرر",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 97
+  },
+  {
+    "verb": "pull",
+    "translation": "يسحب",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 98
+  },
+  {
+    "verb": "break",
+    "translation": "يكسر",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 99
+  },
+  {
+    "verb": "explain",
+    "translation": "يشرح",
+    "level": "A1",
+    "domain": "academic",
+    "rank": 100
+  },
+  {
+    "verb": "hope",
+    "translation": "يأمل",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 101
+  },
+  {
+    "verb": "develop",
+    "translation": "يطور",
+    "level": "A1",
+    "domain": "academic",
+    "rank": 102
+  },
+  {
+    "verb": "carry",
+    "translation": "يحمل",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 103
+  },
+  {
+    "verb": "drive",
+    "translation": "يقود",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 104
+  },
+  {
+    "verb": "drink",
+    "translation": "يشرب",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 105
+  },
+  {
+    "verb": "eat",
+    "translation": "يأكل",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 106
+  },
+  {
+    "verb": "enjoy",
+    "translation": "يستمتع",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 107
+  },
+  {
+    "verb": "finish",
+    "translation": "ينهي",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 108
+  },
+  {
+    "verb": "fly",
+    "translation": "يطير",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 109
+  },
+  {
+    "verb": "forget",
+    "translation": "ينسى",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 110
+  },
+  {
+    "verb": "listen",
+    "translation": "يستمع",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 111
+  },
+  {
+    "verb": "close",
+    "translation": "يغلق",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 112
+  },
+  {
+    "verb": "answer",
+    "translation": "يجيب",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 113
+  },
+  {
+    "verb": "arrive",
+    "translation": "يصل",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 114
+  },
+  {
+    "verb": "choose",
+    "translation": "يختار",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 115
+  },
+  {
+    "verb": "clean",
+    "translation": "ينظف",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 116
+  },
+  {
+    "verb": "cook",
+    "translation": "يطبخ",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 117
+  },
+  {
+    "verb": "dance",
+    "translation": "يرقص",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 118
+  },
+  {
+    "verb": "draw",
+    "translation": "يرسم",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 119
+  },
+  {
+    "verb": "dress",
+    "translation": "يرتدي",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 120
+  },
+  {
+    "verb": "end",
+    "translation": "ينتهي",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 121
+  },
+  {
+    "verb": "film",
+    "translation": "يصور",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 122
+  },
+  {
+    "verb": "fill",
+    "translation": "يملأ",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 123
+  },
+  {
+    "verb": "guess",
+    "translation": "يخمن",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 124
+  },
+  {
+    "verb": "hate",
+    "translation": "يكره",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 125
+  },
+  {
+    "verb": "invite",
+    "translation": "يدعو",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 126
+  },
+  {
+    "verb": "join",
+    "translation": "ينضم",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 127
+  },
+  {
+    "verb": "jump",
+    "translation": "يقفز",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 128
+  },
+  {
+    "verb": "laugh",
+    "translation": "يضحك",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 129
+  },
+  {
+    "verb": "lie",
+    "translation": "يستلقي / يكذب",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 130
+  },
+  {
+    "verb": "marry",
+    "translation": "يتزوج",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 131
+  },
+  {
+    "verb": "miss",
+    "translation": "يفتقد / يفوته",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 132
+  },
+  {
+    "verb": "paint",
+    "translation": "يدهن / يرسم",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 133
+  },
+  {
+    "verb": "phone",
+    "translation": "يهاتف",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 134
+  },
+  {
+    "verb": "pick",
+    "translation": "يختار / يلتقط",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 135
+  },
+  {
+    "verb": "plan",
+    "translation": "يخطط",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 136
+  },
+  {
+    "verb": "practice",
+    "translation": "يتدرب",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 137
+  },
+  {
+    "verb": "prefer",
+    "translation": "يفضل",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 138
+  },
+  {
+    "verb": "prepare",
+    "translation": "يستعد / يجهز",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 139
+  },
+  {
+    "verb": "push",
+    "translation": "يدفع",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 140
+  },
+  {
+    "verb": "rain",
+    "translation": "تمطر",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 141
+  },
+  {
+    "verb": "relax",
+    "translation": "يسترخي",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 142
+  },
+  {
+    "verb": "rent",
+    "translation": "يستأجر",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 143
+  },
+  {
+    "verb": "repair",
+    "translation": "يصلح",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 144
+  },
+  {
+    "verb": "repeat",
+    "translation": "يكرر",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 145
+  },
+  {
+    "verb": "reply",
+    "translation": "يرد",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 146
+  },
+  {
+    "verb": "rest",
+    "translation": "يستريح",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 147
+  },
+  {
+    "verb": "return",
+    "translation": "يعود / يرجع",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 148
+  },
+  {
+    "verb": "ride",
+    "translation": "يركب",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 149
+  },
+  {
+    "verb": "save",
+    "translation": "يحفظ / يوفر",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 150
+  },
+  {
+    "verb": "share",
+    "translation": "يشارك",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 151
+  },
+  {
+    "verb": "shop",
+    "translation": "يتسوق",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 152
+  },
+  {
+    "verb": "shout",
+    "translation": "يصرخ",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 153
+  },
+  {
+    "verb": "sing",
+    "translation": "يغني",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 154
+  },
+  {
+    "verb": "sleep",
+    "translation": "ينام",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 155
+  },
+  {
+    "verb": "smile",
+    "translation": "يبتسم",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 156
+  },
+  {
+    "verb": "snow",
+    "translation": "تثلج",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 157
+  },
+  {
+    "verb": "spell",
+    "translation": "يتهجأ",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 158
+  },
+  {
+    "verb": "study",
+    "translation": "يدرس",
+    "level": "A1",
+    "domain": "academic",
+    "rank": 159
+  },
+  {
+    "verb": "swim",
+    "translation": "يسبح",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 160
+  },
+  {
+    "verb": "taste",
+    "translation": "يتذوق",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 161
+  },
+  {
+    "verb": "teach",
+    "translation": "يدرس / يعلم",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 162
+  },
+  {
+    "verb": "telephone",
+    "translation": "يهاتف",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 163
+  },
+  {
+    "verb": "test",
+    "translation": "يختبر",
+    "level": "A1",
+    "domain": "academic",
+    "rank": 164
+  },
+  {
+    "verb": "thank",
+    "translation": "يشكر",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 165
+  },
+  {
+    "verb": "travel",
+    "translation": "يسافر",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 166
+  },
+  {
+    "verb": "visit",
+    "translation": "يزور",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 167
+  },
+  {
+    "verb": "wake",
+    "translation": "يستيقظ",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 168
+  },
+  {
+    "verb": "wash",
+    "translation": "يغسل",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 169
+  },
+  {
+    "verb": "wear",
+    "translation": "يرتدي",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 170
+  },
+  {
+    "verb": "wish",
+    "translation": "يتمنى",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 171
+  },
+  {
+    "verb": "worry",
+    "translation": "يقلق",
+    "level": "A1",
+    "domain": "everyday",
+    "rank": 172
+  },
+  {
+    "verb": "describe",
+    "translation": "يصف",
+    "level": "A2",
+    "domain": "everyday",
+    "rank": 173
+  },
+  {
+    "verb": "improve",
+    "translation": "يحسّن",
+    "level": "A2",
+    "domain": "everyday",
+    "rank": 174
+  },
+  {
+    "verb": "avoid",
+    "translation": "يتجنّب",
+    "level": "A2",
+    "domain": "everyday",
+    "rank": 175
+  },
+  {
+    "verb": "confirm",
+    "translation": "يؤكّد",
+    "level": "A2",
+    "domain": "academic",
+    "rank": 176
+  },
+  {
+    "verb": "reduce",
+    "translation": "يقلّل",
+    "level": "A2",
+    "domain": "academic",
+    "rank": 177
+  },
+  {
+    "verb": "achieve",
+    "translation": "يحقق / ينجز",
+    "level": "A2",
+    "domain": "academic",
+    "rank": 178
+  },
+  {
+    "verb": "compare",
+    "translation": "يقارن",
+    "level": "B1",
+    "domain": "academic",
+    "rank": 179
+  },
+  {
+    "verb": "analyze",
+    "translation": "يحلّل",
+    "level": "B1",
+    "domain": "academic",
+    "rank": 180
+  },
+  {
+    "verb": "demonstrate",
+    "translation": "يوضّح / يبرهن",
+    "level": "B1",
+    "domain": "academic",
+    "rank": 181
+  },
+  {
+    "verb": "discover",
+    "translation": "يكتشف",
+    "level": "A2",
+    "domain": "everyday",
+    "rank": 182
+  },
+  {
+    "verb": "advise",
+    "translation": "ينصح",
+    "level": "A2",
+    "domain": "everyday",
+    "rank": 183
+  },
+  {
+    "verb": "refuse",
+    "translation": "يرفض",
+    "level": "A2",
+    "domain": "everyday",
+    "rank": 184
+  },
+  {
+    "verb": "complain",
+    "translation": "يشكو",
+    "level": "A2",
+    "domain": "everyday",
+    "rank": 185
+  },
+  {
+    "verb": "adjust",
+    "translation": "يعدّل / يضبط",
+    "level": "A2",
+    "domain": "everyday",
+    "rank": 186
+  },
+  {
+    "verb": "predict",
+    "translation": "يتنبّأ",
+    "level": "A2",
+    "domain": "academic",
+    "rank": 187
+  },
+  {
+    "verb": "evaluate",
+    "translation": "يقيّم",
+    "level": "B1",
+    "domain": "academic",
+    "rank": 188
+  },
+  {
+    "verb": "conclude",
+    "translation": "يستنتج",
+    "level": "B1",
+    "domain": "academic",
+    "rank": 189
+  },
+  {
+    "verb": "estimate",
+    "translation": "يقدّر",
+    "level": "B1",
+    "domain": "academic",
+    "rank": 190
+  },
+  {
+    "verb": "expand",
+    "translation": "يوسّع",
+    "level": "B1",
+    "domain": "academic",
+    "rank": 191
+  },
+  {
+    "verb": "resolve",
+    "translation": "يحلّ / يسوّي",
+    "level": "B1",
+    "domain": "everyday",
+    "rank": 192
+  },
+  {
+    "verb": "appreciate",
+    "translation": "يقدّر / يثمن",
+    "level": "B1",
+    "domain": "everyday",
+    "rank": 193
+  },
+  {
+    "verb": "persuade",
+    "translation": "يقنع",
+    "level": "B1",
+    "domain": "everyday",
+    "rank": 194
+  },
+  {
+    "verb": "publish",
+    "translation": "ينشر",
+    "level": "B1",
+    "domain": "academic",
+    "rank": 195
+  },
+  {
+    "verb": "survive",
+    "translation": "ينجو",
+    "level": "B1",
+    "domain": "everyday",
+    "rank": 196
+  },
+  {
+    "verb": "implement",
+    "translation": "ينفّذ / يطبّق",
+    "level": "B2",
+    "domain": "academic",
+    "rank": 197
+  },
+  {
+    "verb": "emphasize",
+    "translation": "يؤكّد على",
+    "level": "B2",
+    "domain": "academic",
+    "rank": 198
+  },
+  {
+    "verb": "clarify",
+    "translation": "يوضّح",
+    "level": "B2",
+    "domain": "academic",
+    "rank": 199
+  },
+  {
+    "verb": "justify",
+    "translation": "يبرّر",
+    "level": "B2",
+    "domain": "academic",
+    "rank": 200
+  },
+  {
+    "verb": "monitor",
+    "translation": "يراقب",
+    "level": "B2",
+    "domain": "academic",
+    "rank": 201
+  },
+  {
+    "verb": "infer",
+    "translation": "يستنتج / يستدلّ",
+    "level": "B2",
+    "domain": "academic",
+    "rank": 202
+  },
+  {
+    "verb": "attribute",
+    "translation": "يعزو / ينسب إلى",
+    "level": "B2",
+    "domain": "academic",
+    "rank": 203
+  },
+  {
+    "verb": "contradict",
+    "translation": "يناقض",
+    "level": "B2",
+    "domain": "academic",
+    "rank": 204
+  },
+  {
+    "verb": "retain",
+    "translation": "يحتفظ بـ",
+    "level": "B2",
+    "domain": "academic",
+    "rank": 205
+  },
+  {
+    "verb": "compensate",
+    "translation": "يعوّض",
+    "level": "B2",
+    "domain": "everyday",
+    "rank": 206
+  },
+  {
+    "verb": "sustain",
+    "translation": "يستدام / يواصل",
+    "level": "C1",
+    "domain": "academic",
+    "rank": 207
+  },
+  {
+    "verb": "correlate",
+    "translation": "يربط إحصائيًا",
+    "level": "C1",
+    "domain": "academic",
+    "rank": 208
+  },
+  {
+    "verb": "synthesize",
+    "translation": "يركّب / يدمج",
+    "level": "C1",
+    "domain": "academic",
+    "rank": 209
+  },
+  {
+    "verb": "consolidate",
+    "translation": "يدمج / يوحّد",
+    "level": "C1",
+    "domain": "academic",
+    "rank": 210
+  },
+  {
+    "verb": "endorse",
+    "translation": "يؤيّد / يعتمد",
+    "level": "C1",
+    "domain": "academic",
+    "rank": 211
+  },
+  {
+    "verb": "disseminate",
+    "translation": "ينشر / يعمّم",
+    "level": "C1",
+    "domain": "academic",
+    "rank": 212
+  },
+  {
+    "verb": "warrant",
+    "translation": "يبرّر / يسوّغ",
+    "level": "C1",
+    "domain": "academic",
+    "rank": 213
+  },
+  {
+    "verb": "exacerbate",
+    "translation": "يفاقم",
+    "level": "C1",
+    "domain": "academic",
+    "rank": 214
+  },
+  {
+    "verb": "reconcile",
+    "translation": "يوفّق بين",
+    "level": "C2",
+    "domain": "academic",
+    "rank": 215
+  },
+  {
+    "verb": "ascertain",
+    "translation": "يتحقّق من / يتيقّن",
+    "level": "C2",
+    "domain": "academic",
+    "rank": 216
+  },
+  {
+    "verb": "supersede",
+    "translation": "يحلّ محلّ",
+    "level": "C2",
+    "domain": "academic",
+    "rank": 217
+  },
+  {
+    "verb": "juxtapose",
+    "translation": "يُجاور / يقابل",
+    "level": "C2",
+    "domain": "academic",
+    "rank": 218
+  },
+  {
+    "verb": "abridge",
+    "translation": "يختصر",
+    "level": "C2",
+    "domain": "academic",
+    "rank": 219
+  },
+  {
+    "verb": "demystify",
+    "translation": "يبسّط / يزيل الغموض",
+    "level": "C2",
+    "domain": "academic",
+    "rank": 220
+  },
+  [
+    {
+      "verb": "abandon",
+      "translation": "يتخلى عن / يهجر",
+      "level": "B2",
+      "domain": "everyday",
+      "rank": 221
+    },
+    {
+      "verb": "abolish",
+      "translation": "يلغي / يُبطل",
+      "level": "C1",
+      "domain": "academic",
+      "rank": 222
+    },
+    {
+      "verb": "absorb",
+      "translation": "يمتص / يستوعب",
+      "level": "B2",
+      "domain": "academic",
+      "rank": 223
+    },
+    {
+      "verb": "accelerate",
+      "translation": "يسرّع / يعجّل",
+      "level": "C1",
+      "domain": "academic",
+      "rank": 224
+    },
+    {
+      "verb": "accommodate",
+      "translation": "يستوعب / يؤوي",
+      "level": "B2",
+      "domain": "everyday",
+      "rank": 225
+    },
+    {
+      "verb": "accompany",
+      "translation": "يرافق",
+      "level": "B2",
+      "domain": "everyday",
+      "rank": 226
+    },
+    {
+      "verb": "accomplish",
+      "translation": "ينجز / يحقق",
+      "level": "B2",
+      "domain": "academic",
+      "rank": 227
+    },
+    {
+      "verb": "account",
+      "translation": "يفسّر / يشكل نسبة",
+      "level": "B2",
+      "domain": "academic",
+      "rank": 228
+    },
+    {
+      "verb": "accumulate",
+      "translation": "يجمع / يراكم",
+      "level": "C1",
+      "domain": "academic",
+      "rank": 229
+    },
+    {
+      "verb": "accuse",
+      "translation": "يتهم",
+      "level": "B2",
+      "domain": "everyday",
+      "rank": 230
+    },
+    {
+      "verb": "acknowledge",
+      "translation": "يعترف بـ / يقرّ",
+      "level": "B2",
+      "domain": "academic",
+      "rank": 231
+    },
+    {
+      "verb": "acquire",
+      "translation": "يكتسب / يحصل على",
+      "level": "B2",
+      "domain": "academic",
+      "rank": 232
+    },
+    {
+      "verb": "adapt",
+      "translation": "يتكيف / يكيّف",
+      "level": "B2",
+      "domain": "academic",
+      "rank": 233
+    },
+    {
+      "verb": "adhere",
+      "translation": "يلتزم بـ / يلتصق",
+      "level": "C1",
+      "domain": "academic",
+      "rank": 234
+    },
+    {
+      "verb": "administer",
+      "translation": "يدير / يطبّق",
+      "level": "C1",
+      "domain": "academic",
+      "rank": 235
+    },
+    {
+      "verb": "advocate",
+      "translation": "يدعو إلى / يؤيد",
+      "level": "C1",
+      "domain": "academic",
+      "rank": 236
+    },
+    {
+      "verb": "affect",
+      "translation": "يؤثر على",
+      "level": "B1",
+      "domain": "academic",
+      "rank": 237
+    },
+    {
+      "verb": "allege",
+      "translation": "يزعم / يدّعي",
+      "level": "C1",
+      "domain": "academic",
+      "rank": 238
+    },
+    {
+      "verb": "allocate",
+      "translation": "يخصّص / يوزّع",
+      "level": "C1",
+      "domain": "academic",
+      "rank": 239
+    },
+    {
+      "verb": "alter",
+      "translation": "يغيّر / يعدّل",
+      "level": "B2",
+      "domain": "academic",
+      "rank": 240
+    },
+    {
+      "verb": "amend",
+      "translation": "يعدّل (نصًا أو قانونًا)",
+      "level": "C1",
+      "domain": "academic",
+      "rank": 241
+    },
+    {
+      "verb": "anticipate",
+      "translation": "يتوقع / يستبق",
+      "level": "B2",
+      "domain": "academic",
+      "rank": 242
+    },
+    {
+      "verb": "appeal",
+      "translation": "يناشد / يروق لـ",
+      "level": "B2",
+      "domain": "everyday",
+      "rank": 243
+    },
+    {
+      "verb": "appoint",
+      "translation": "يعيّن",
+      "level": "C1",
+      "domain": "everyday",
+      "rank": 244
+    },
+    {
+      "verb": "approach",
+      "translation": "يقترب / يتناول",
+      "level": "B2",
+      "domain": "academic",
+      "rank": 245
+    },
+    {
+      "verb": "approve",
+      "translation": "يوافق على",
+      "level": "B2",
+      "domain": "everyday",
+      "rank": 246
+    },
+    {
+      "verb": "arise",
+      "translation": "ينشأ / يظهر",
+      "level": "B2",
+      "domain": "academic",
+      "rank": 247
+    },
+    {
+      "verb": "assert",
+      "translation": "يؤكد / يجزم",
+      "level": "C1",
+      "domain": "academic",
+      "rank": 248
+    },
+    {
+      "verb": "assess",
+      "translation": "يقيّم / يقدّر",
+      "level": "B2",
+      "domain": "academic",
+      "rank": 249
+    },
+    {
+      "verb": "assign",
+      "translation": "يعيّن / يكلّف",
+      "level": "B2",
+      "domain": "academic",
+      "rank": 250
+    },
+    {
+      "verb": "assist",
+      "translation": "يساعد / يعاون",
+      "level": "B2",
+      "domain": "everyday",
+      "rank": 251
+    },
+    {
+      "verb": "assume",
+      "translation": "يفترض",
+      "level": "B2",
+      "domain": "academic",
+      "rank": 252
+    },
+    {
+      "verb": "assure",
+      "translation": "يؤكد / يطمئن",
+      "level": "B2",
+      "domain": "everyday",
+      "rank": 253
+    },
+    {
+      "verb": "attach",
+      "translation": "يرفق / يربط",
+      "level": "B1",
+      "domain": "everyday",
+      "rank": 254
+    },
+    {
+      "verb": "attain",
+      "translation": "يحقق / يبلغ",
+      "level": "C1",
+      "domain": "academic",
+      "rank": 255
+    },
+    {
+      "verb": "ban",
+      "translation": "يحظر / يمنع",
+      "level": "B2",
+      "domain": "everyday",
+      "rank": 256
+    },
+    {
+      "verb": "boost",
+      "translation": "يعزّز / يرفع",
+      "level": "B2",
+      "domain": "academic",
+      "rank": 257
+    },
+    {
+      "verb": "calculate",
+      "translation": "يحسب",
+      "level": "B2",
+      "domain": "academic",
+      "rank": 258
+    },
+    {
+      "verb": "capture",
+      "translation": "يلتقط / يأسر",
+      "level": "B2",
+      "domain": "everyday",
+      "rank": 259
+    },
+    {
+      "verb": "cease",
+      "translation": "يتوقف / يكفّ",
+      "level": "C1",
+      "domain": "academic",
+      "rank": 260
+    },
+    {
+      "verb": "cite",
+      "translation": "يستشهد بـ / يذكر",
+      "level": "C1",
+      "domain": "academic",
+      "rank": 261
+    },
+    {
+      "verb": "claim",
+      "translation": "يدّعي / يطالب",
+      "level": "B1",
+      "domain": "academic",
+      "rank": 262
+    },
+    {
+      "verb": "coincide",
+      "translation": "يتزامن / يتصادف",
+      "level": "C1",
+      "domain": "academic",
+      "rank": 263
+    },
+    {
+      "verb": "collapse",
+      "translation": "ينهار / يسقط",
+      "level": "B2",
+      "domain": "everyday",
+      "rank": 264
+    },
+    {
+      "verb": "commit",
+      "translation": "يلتزم / يرتكب",
+      "level": "B2",
+      "domain": "academic",
+      "rank": 265
+    },
+    {
+      "verb": "compel",
+      "translation": "يجبر / يُلزم",
+      "level": "C1",
+      "domain": "academic",
+      "rank": 266
+    },
+    {
+      "verb": "compile",
+      "translation": "يجمع / يؤلف",
+      "level": "C1",
+      "domain": "academic",
+      "rank": 267
+    },
+    {
+      "verb": "comply",
+      "translation": "يمتثل / يلتزم",
+      "level": "C1",
+      "domain": "academic",
+      "rank": 268
+    },
+    {
+      "verb": "comprise",
+      "translation": "يتكون من / يشمل",
+      "level": "C1",
+      "domain": "academic",
+      "rank": 269
+    },
+    {
+      "verb": "conceive",
+      "translation": "يتصور / يبتكر",
+      "level": "C1",
+      "domain": "academic",
+      "rank": 270
+    },
+    {
+      "verb": "concede",
+      "translation": "يعترف / يسلّم بـ",
+      "level": "C1",
+      "domain": "academic",
+      "rank": 271
+    },
+    {
+      "verb": "conduct",
+      "translation": "يجري / يدير",
+      "level": "B2",
+      "domain": "academic",
+      "rank": 272
+    },
+    {
+      "verb": "confer",
+      "translation": "يمنح / يتشاور",
+      "level": "C1",
+      "domain": "academic",
+      "rank": 273
+    },
+    {
+      "verb": "confront",
+      "translation": "يواجه",
+      "level": "C1",
+      "domain": "everyday",
+      "rank": 274
+    },
+    {
+      "verb": "constitute",
+      "translation": "يشكّل / يؤلّف",
+      "level": "C1",
+      "domain": "academic",
+      "rank": 275
+    },
+    {
+      "verb": "constrain",
+      "translation": "يقيّد / يحدّ",
+      "level": "C1",
+      "domain": "academic",
+      "rank": 276
+    },
+    {
+      "verb": "construct",
+      "translation": "يبني / ينشئ",
+      "level": "B2",
+      "domain": "academic",
+      "rank": 277
+    },
+    {
+      "verb": "consult",
+      "translation": "يستشير / يراجع",
+      "level": "B2",
+      "domain": "academic",
+      "rank": 278
+    },
+    {
+      "verb": "consume",
+      "translation": "يستهلك",
+      "level": "B2",
+      "domain": "academic",
+      "rank": 279
+    },
+    {
+      "verb": "contend",
+      "translation": "يجادل / يؤكد",
+      "level": "C1",
+      "domain": "academic",
+      "rank": 280
+    },
+    {
+      "verb": "convert",
+      "translation": "يحوّل",
+      "level": "B2",
+      "domain": "academic",
+      "rank": 281
+    },
+    {
+      "verb": "convey",
+      "translation": "ينقل / يعبّر عن",
+      "level": "B2",
+      "domain": "academic",
+      "rank": 282
+    },
+    {
+      "verb": "convince",
+      "translation": "يقنع",
+      "level": "B1",
+      "domain": "everyday",
+      "rank": 283
+    },
+    {
+      "verb": "cooperate",
+      "translation": "يتعاون",
+      "level": "B2",
+      "domain": "everyday",
+      "rank": 284
+    },
+    {
+      "verb": "cope",
+      "translation": "يتعامل مع / يتحمل",
+      "level": "B2",
+      "domain": "everyday",
+      "rank": 285
+    },
+    {
+      "verb": "decline",
+      "translation": "يرفض / ينخفض",
+      "level": "B2",
+      "domain": "academic",
+      "rank": 286
+    },
+    {
+      "verb": "dedicate",
+      "translation": "يكرّس / يخصّص",
+      "level": "C1",
+      "domain": "everyday",
+      "rank": 287
+    },
+    {
+      "verb": "define",
+      "translation": "يعرّف / يحدّد",
+      "level": "B1",
+      "domain": "academic",
+      "rank": 288
+    },
+    {
+      "verb": "derive",
+      "translation": "يستمد / يشتق",
+      "level": "C1",
+      "domain": "academic",
+      "rank": 289
+    },
+    {
+      "verb": "detect",
+      "translation": "يكتشف / يرصد",
+      "level": "B2",
+      "domain": "academic",
+      "rank": 290
+    },
+    {
+      "verb": "devise",
+      "translation": "يبتكر / يضع خطة",
+      "level": "C1",
+      "domain": "academic",
+      "rank": 291
+    },
+    {
+      "verb": "devote",
+      "translation": "يكرّس / يهب",
+      "level": "B2",
+      "domain": "everyday",
+      "rank": 292
+    },
+    {
+      "verb": "diminish",
+      "translation": "يقلّل / يتضاءل",
+      "level": "C1",
+      "domain": "academic",
+      "rank": 293
+    },
+    {
+      "verb": "discard",
+      "translation": "يتخلّص من / يستبعد",
+      "level": "C1",
+      "domain": "everyday",
+      "rank": 294
+    },
+    {
+      "verb": "display",
+      "translation": "يعرض / يُظهر",
+      "level": "B2",
+      "domain": "academic",
+      "rank": 295
+    },
+    {
+      "verb": "distinguish",
+      "translation": "يميّز / يفرّق",
+      "level": "B2",
+      "domain": "academic",
+      "rank": 296
+    },
+    {
+      "verb": "distribute",
+      "translation": "يوزّع",
+      "level": "B2",
+      "domain": "academic",
+      "rank": 297
+    },
+    {
+      "verb": "dominate",
+      "translation": "يهيمن / يسيطر",
+      "level": "B2",
+      "domain": "academic",
+      "rank": 298
+    },
+    {
+      "verb": "eliminate",
+      "translation": "يزيل / يقضي على",
+      "level": "B2",
+      "domain": "academic",
+      "rank": 299
+    },
+    {
+      "verb": "emerge",
+      "translation": "يظهر / يبرز",
+      "level": "B2",
+      "domain": "academic",
+      "rank": 300
+    },
+    [
+      {
+        "verb": "abandon",
+        "translation": "يتخلى عن / يهجر",
+        "level": "B2",
+        "domain": "everyday",
+        "rank": 221
+      },
+      {
+        "verb": "abolish",
+        "translation": "يلغي / يُبطل",
+        "level": "C1",
+        "domain": "academic",
+        "rank": 222
+      },
+      {
+        "verb": "absorb",
+        "translation": "يمتص / يستوعب",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 223
+      },
+      {
+        "verb": "accelerate",
+        "translation": "يسرّع / يعجّل",
+        "level": "C1",
+        "domain": "academic",
+        "rank": 224
+      },
+      {
+        "verb": "accommodate",
+        "translation": "يستوعب / يؤوي",
+        "level": "B2",
+        "domain": "everyday",
+        "rank": 225
+      },
+      {
+        "verb": "accompany",
+        "translation": "يرافق",
+        "level": "B2",
+        "domain": "everyday",
+        "rank": 226
+      },
+      {
+        "verb": "accomplish",
+        "translation": "ينجز / يحقق",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 227
+      },
+      {
+        "verb": "account",
+        "translation": "يفسّر / يشكل نسبة",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 228
+      },
+      {
+        "verb": "accumulate",
+        "translation": "يجمع / يراكم",
+        "level": "C1",
+        "domain": "academic",
+        "rank": 229
+      },
+      {
+        "verb": "accuse",
+        "translation": "يتهم",
+        "level": "B2",
+        "domain": "everyday",
+        "rank": 230
+      },
+      {
+        "verb": "acknowledge",
+        "translation": "يعترف بـ / يقرّ",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 231
+      },
+      {
+        "verb": "acquire",
+        "translation": "يكتسب / يحصل على",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 232
+      },
+      {
+        "verb": "adapt",
+        "translation": "يتكيف / يكيّف",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 233
+      },
+      {
+        "verb": "adhere",
+        "translation": "يلتزم بـ / يلتصق",
+        "level": "C1",
+        "domain": "academic",
+        "rank": 234
+      },
+      {
+        "verb": "administer",
+        "translation": "يدير / يطبّق",
+        "level": "C1",
+        "domain": "academic",
+        "rank": 235
+      },
+      {
+        "verb": "advocate",
+        "translation": "يدعو إلى / يؤيد",
+        "level": "C1",
+        "domain": "academic",
+        "rank": 236
+      },
+      {
+        "verb": "affect",
+        "translation": "يؤثر على",
+        "level": "B1",
+        "domain": "academic",
+        "rank": 237
+      },
+      {
+        "verb": "allege",
+        "translation": "يزعم / يدّعي",
+        "level": "C1",
+        "domain": "academic",
+        "rank": 238
+      },
+      {
+        "verb": "allocate",
+        "translation": "يخصّص / يوزّع",
+        "level": "C1",
+        "domain": "academic",
+        "rank": 239
+      },
+      {
+        "verb": "alter",
+        "translation": "يغيّر / يعدّل",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 240
+      },
+      {
+        "verb": "amend",
+        "translation": "يعدّل (نصًا أو قانونًا)",
+        "level": "C1",
+        "domain": "academic",
+        "rank": 241
+      },
+      {
+        "verb": "anticipate",
+        "translation": "يتوقع / يستبق",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 242
+      },
+      {
+        "verb": "appeal",
+        "translation": "يناشد / يروق لـ",
+        "level": "B2",
+        "domain": "everyday",
+        "rank": 243
+      },
+      {
+        "verb": "appoint",
+        "translation": "يعيّن",
+        "level": "C1",
+        "domain": "everyday",
+        "rank": 244
+      },
+      {
+        "verb": "approach",
+        "translation": "يقترب / يتناول",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 245
+      },
+      {
+        "verb": "approve",
+        "translation": "يوافق على",
+        "level": "B2",
+        "domain": "everyday",
+        "rank": 246
+      },
+      {
+        "verb": "arise",
+        "translation": "ينشأ / يظهر",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 247
+      },
+      {
+        "verb": "assert",
+        "translation": "يؤكد / يجزم",
+        "level": "C1",
+        "domain": "academic",
+        "rank": 248
+      },
+      {
+        "verb": "assess",
+        "translation": "يقيّم / يقدّر",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 249
+      },
+      {
+        "verb": "assign",
+        "translation": "يعيّن / يكلّف",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 250
+      },
+      {
+        "verb": "assist",
+        "translation": "يساعد / يعاون",
+        "level": "B2",
+        "domain": "everyday",
+        "rank": 251
+      },
+      {
+        "verb": "assume",
+        "translation": "يفترض",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 252
+      },
+      {
+        "verb": "assure",
+        "translation": "يؤكد / يطمئن",
+        "level": "B2",
+        "domain": "everyday",
+        "rank": 253
+      },
+      {
+        "verb": "attach",
+        "translation": "يرفق / يربط",
+        "level": "B1",
+        "domain": "everyday",
+        "rank": 254
+      },
+      {
+        "verb": "attain",
+        "translation": "يحقق / يبلغ",
+        "level": "C1",
+        "domain": "academic",
+        "rank": 255
+      },
+      {
+        "verb": "ban",
+        "translation": "يحظر / يمنع",
+        "level": "B2",
+        "domain": "everyday",
+        "rank": 256
+      },
+      {
+        "verb": "boost",
+        "translation": "يعزّز / يرفع",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 257
+      },
+      {
+        "verb": "calculate",
+        "translation": "يحسب",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 258
+      },
+      {
+        "verb": "capture",
+        "translation": "يلتقط / يأسر",
+        "level": "B2",
+        "domain": "everyday",
+        "rank": 259
+      },
+      {
+        "verb": "cease",
+        "translation": "يتوقف / يكفّ",
+        "level": "C1",
+        "domain": "academic",
+        "rank": 260
+      },
+      {
+        "verb": "cite",
+        "translation": "يستشهد بـ / يذكر",
+        "level": "C1",
+        "domain": "academic",
+        "rank": 261
+      },
+      {
+        "verb": "claim",
+        "translation": "يدّعي / يطالب",
+        "level": "B1",
+        "domain": "academic",
+        "rank": 262
+      },
+      {
+        "verb": "coincide",
+        "translation": "يتزامن / يتصادف",
+        "level": "C1",
+        "domain": "academic",
+        "rank": 263
+      },
+      {
+        "verb": "collapse",
+        "translation": "ينهار / يسقط",
+        "level": "B2",
+        "domain": "everyday",
+        "rank": 264
+      },
+      {
+        "verb": "commit",
+        "translation": "يلتزم / يرتكب",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 265
+      },
+      {
+        "verb": "compel",
+        "translation": "يجبر / يُلزم",
+        "level": "C1",
+        "domain": "academic",
+        "rank": 266
+      },
+      {
+        "verb": "compile",
+        "translation": "يجمع / يؤلف",
+        "level": "C1",
+        "domain": "academic",
+        "rank": 267
+      },
+      {
+        "verb": "comply",
+        "translation": "يمتثل / يلتزم",
+        "level": "C1",
+        "domain": "academic",
+        "rank": 268
+      },
+      {
+        "verb": "comprise",
+        "translation": "يتكون من / يشمل",
+        "level": "C1",
+        "domain": "academic",
+        "rank": 269
+      },
+      {
+        "verb": "conceive",
+        "translation": "يتصور / يبتكر",
+        "level": "C1",
+        "domain": "academic",
+        "rank": 270
+      },
+      {
+        "verb": "concede",
+        "translation": "يعترف / يسلّم بـ",
+        "level": "C1",
+        "domain": "academic",
+        "rank": 271
+      },
+      {
+        "verb": "conduct",
+        "translation": "يجري / يدير",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 272
+      },
+      {
+        "verb": "confer",
+        "translation": "يمنح / يتشاور",
+        "level": "C1",
+        "domain": "academic",
+        "rank": 273
+      },
+      {
+        "verb": "confront",
+        "translation": "يواجه",
+        "level": "C1",
+        "domain": "everyday",
+        "rank": 274
+      },
+      {
+        "verb": "constitute",
+        "translation": "يشكّل / يؤلّف",
+        "level": "C1",
+        "domain": "academic",
+        "rank": 275
+      },
+      {
+        "verb": "constrain",
+        "translation": "يقيّد / يحدّ",
+        "level": "C1",
+        "domain": "academic",
+        "rank": 276
+      },
+      {
+        "verb": "construct",
+        "translation": "يبني / ينشئ",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 277
+      },
+      {
+        "verb": "consult",
+        "translation": "يستشير / يراجع",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 278
+      },
+      {
+        "verb": "consume",
+        "translation": "يستهلك",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 279
+      },
+      {
+        "verb": "contend",
+        "translation": "يجادل / يؤكد",
+        "level": "C1",
+        "domain": "academic",
+        "rank": 280
+      },
+      {
+        "verb": "convert",
+        "translation": "يحوّل",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 281
+      },
+      {
+        "verb": "convey",
+        "translation": "ينقل / يعبّر عن",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 282
+      },
+      {
+        "verb": "convince",
+        "translation": "يقنع",
+        "level": "B1",
+        "domain": "everyday",
+        "rank": 283
+      },
+      {
+        "verb": "cooperate",
+        "translation": "يتعاون",
+        "level": "B2",
+        "domain": "everyday",
+        "rank": 284
+      },
+      {
+        "verb": "cope",
+        "translation": "يتعامل مع / يتحمل",
+        "level": "B2",
+        "domain": "everyday",
+        "rank": 285
+      },
+      {
+        "verb": "decline",
+        "translation": "يرفض / ينخفض",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 286
+      },
+      {
+        "verb": "dedicate",
+        "translation": "يكرّس / يخصّص",
+        "level": "C1",
+        "domain": "everyday",
+        "rank": 287
+      },
+      {
+        "verb": "define",
+        "translation": "يعرّف / يحدّد",
+        "level": "B1",
+        "domain": "academic",
+        "rank": 288
+      },
+      {
+        "verb": "derive",
+        "translation": "يستمد / يشتق",
+        "level": "C1",
+        "domain": "academic",
+        "rank": 289
+      },
+      {
+        "verb": "detect",
+        "translation": "يكتشف / يرصد",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 290
+      },
+      {
+        "verb": "devise",
+        "translation": "يبتكر / يضع خطة",
+        "level": "C1",
+        "domain": "academic",
+        "rank": 291
+      },
+      {
+        "verb": "devote",
+        "translation": "يكرّس / يهب",
+        "level": "B2",
+        "domain": "everyday",
+        "rank": 292
+      },
+      {
+        "verb": "diminish",
+        "translation": "يقلّل / يتضاءل",
+        "level": "C1",
+        "domain": "academic",
+        "rank": 293
+      },
+      {
+        "verb": "discard",
+        "translation": "يتخلّص من / يستبعد",
+        "level": "C1",
+        "domain": "everyday",
+        "rank": 294
+      },
+      {
+        "verb": "display",
+        "translation": "يعرض / يُظهر",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 295
+      },
+      {
+        "verb": "distinguish",
+        "translation": "يميّز / يفرّق",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 296
+      },
+      {
+        "verb": "distribute",
+        "translation": "يوزّع",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 297
+      },
+      {
+        "verb": "dominate",
+        "translation": "يهيمن / يسيطر",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 298
+      },
+      {
+        "verb": "eliminate",
+        "translation": "يزيل / يقضي على",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 299
+      },
+      {
+        "verb": "emerge",
+        "translation": "يظهر / يبرز",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 300
+      },
+       {
+        "verb": "use up",
+        "translation": "يستخدم بالكامل / ينفد",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 301
+      },
+      {
+        "verb": "push",
+        "translation": "يضغط / يدفع",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 302
+      },
+      {
+        "verb": "pull",
+        "translation": "يُسحب / يُدفع",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 303
+      },
+      {
+        "verb": "publish",
+        "translation": "يُنشّر / يُصدر",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 304
+      },
+      {
+        "verb": "read",
+        "translation": "يقرأ / يُحصّل",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 305
+      },
+      {
+        "verb": "surf",
+        "translation": " يتصفح الأنترنت / يركب الأمواج",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 306
+      },
+      {
+        "verb": "download",
+        "translation": "يُنزّل / يحمل من الإنترنت",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 301
+      },
+      {
+        "verb": "upload",
+        "translation": "يحمّل على الإنترنت",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 302
+      },
+      {
+        "verb": "stream",
+        "translation": "يبث / يشاهد مباشرة على الإنترنت",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 303
+      },
+      {
+        "verb": "browse",
+        "translation": "يتصفح / يتجول",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 304
+      },
+      {
+        "verb": "install",
+        "translation": "يثبّت / يركّب",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 305
+      },
+      {
+        "verb": "uninstall",
+        "translation": "يزيل التثبيت / يحذف البرنامج",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 306
+      },
+      {
+        "verb": "book",
+        "translation": "يحجز / يحجز مسبقًا ",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 301
+      },
+      {
+        "verb": "reserve",
+        "translation": "يحجز / يحجز مسبقًا ",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 302
+      },
+      {
+        "verb": "cancel",
+        "translation": "يلغي / يوقف",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 303
+      },
+      {
+        "verb": "confirm",
+        "translation": "يؤكد / يثبت",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 304
+      },
+      {
+        "verb": "check in",
+        "translation": "يسجّل الوصول / يتفقد الدخول",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 305
+      },
+      {
+        "verb": "check out",
+        "translation": "يسجّل المغادرة / يتحقق من ",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 306
+      },
+      {
+        "verb": "feed",
+        "translation": "يُطعم / يُغذي",
+        "level": "B2",
+        "domain": "academic",
+        "rank": 304
+      }
+      
+
+    
+      
+
+    ]
+  ]
 ]
